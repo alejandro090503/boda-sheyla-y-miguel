@@ -960,6 +960,11 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:500;color:var(--accent)}
 .lluv-bank .bk-lbl{margin-top:16px;font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .lluv-bank button{margin-top:10px;min-height:44px;padding:10px 24px;border:1.5px solid var(--accent-deep);background:transparent;color:var(--accent-deep);font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.18em;cursor:pointer;touch-action:manipulation}
 
+/* frase de regalos */
+.gift-wish{position:relative;max-width:440px;margin:6px auto 34px;padding:30px 26px;background:rgba(255,255,255,.86);border:1px solid var(--gold-soft);box-shadow:0 18px 40px -20px rgba(30,47,78,.4);animation:levitate 6.5s ease-in-out infinite}
+.gift-wish::before{content:"";position:absolute;inset:-9px;border:1px solid rgba(155,161,171,.55);pointer-events:none}
+.gift-wish p{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(20px,5.4vw,25px);line-height:1.55;color:var(--ink);text-align:center;margin:0}
+
 /* levitación */
 @keyframes levitate{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(0,-9px,0) rotate(var(--lr,.6deg))}}
 .loc-card,.family-block,.padrino-card,.lev-item{animation:levitate 6.5s ease-in-out infinite}
@@ -2133,6 +2138,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
       <div class="eyebrow">Mesa de regalos</div>
       <h2 class="foil-text">Lluvia <em>de</em> sobres</h2>
       <div class="lluv-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+      <div class="gift-wish"><p>Sus buenos deseos son suficientes para nosotros y en caso de querer hacernos un regalito, este puede ser en efectivo</p></div>
 
       <button class="lluv-env" id="lluvEnv" type="button" aria-label="Sobre — toca para abrir" aria-expanded="false">
         <div class="lluv-body" id="lluvBody">
