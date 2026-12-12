@@ -2222,7 +2222,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <div class="container rs-inner">
       <h2 class="rs-ttl foil-text">RSVP</h2>
       <div class="rs-rule" aria-hidden="true"></div>
-      <p class="rs-caps">Confirma antes del<br>10 de diciembre de 2026</p>
+      <p class="rs-caps">Confirma antes del<br>14 de diciembre de 2026</p>
 
       <p class="rs-hi" id="rs-hi" hidden></p>
       <p class="rs-note" id="rs-note" hidden></p>
@@ -2855,7 +2855,7 @@ window.addEventListener('resize',()=>ScrollTrigger.refresh());
 (function initRsvpRs(){
   var PANEL_API = 'https://panel-invitados.vercel.app/api/confirmar';
   var RSVP_URL  = 'https://boda-sheyla-y-miguel.vercel.app';
-  var DEADLINE  = new Date(2026, 11, 10, 23, 59, 59, 999);   /* 10 dic 2026 */
+  var DEADLINE  = new Date(2026, 11, 14, 23, 59, 59, 999);   /* 14 dic 2026 */
   var frozen    = Date.now() > DEADLINE.getTime();
   var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -3039,7 +3039,7 @@ window.addEventListener('resize',()=>ScrollTrigger.refresh());
     if(msg) setFeedback(msg, 'err');
   }
   var MSG_CERRADA = 'Las confirmaciones de esta invitación ya están cerradas. Si necesitas un cambio, contacta a los novios.';
-  var MSG_VENCIDA = 'La fecha límite para confirmar (10 de diciembre de 2026) ya pasó.';
+  var MSG_VENCIDA = 'La fecha límite para confirmar (14 de diciembre de 2026) ya pasó.';
 
   btnYes.disabled = btnNo.disabled = true;
   if(urlPara){
